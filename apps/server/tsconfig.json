@@ -1,0 +1,15 @@
+{
+  "extends": "@mavsai-ai/tsconfig",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "declaration": true,
+    "noEmit": false,
+    "types": ["jest", "node"]
+  },
+  "include": ["src/**/*", "test/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
+
+//  "experimentalDecorators": true,
+//   "emitDecoratorMetadata": true,
+//   "verbatimModuleSyntax": false,

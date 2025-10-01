@@ -1,0 +1,10 @@
+{
+  "error": {
+    "ah": {
+      "auth": {
+        "user_not_admin": "{user} एक admin नहीं है"
+      },
+      "not_found": "संसाधन नहीं मिला"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "error": {
+    "ah": {
+      "auth": {
+        "user_not_admin": "{user} is not an admin"
+      },
+      "not_found": "Resource not found"
+    }
+  }
+}

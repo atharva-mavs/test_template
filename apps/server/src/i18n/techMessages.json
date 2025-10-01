@@ -1,0 +1,10 @@
+{
+  "error": {
+    "ah": {
+      "auth": {
+        "user_not_admin": "User {user} lacks admin privileges (internal code: {code})"
+      },
+      "not_found": "Entity not found in database (query: {query})"
+    }
+  }
+}

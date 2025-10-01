@@ -1,0 +1,56 @@
+{
+  "name": "mavsai-monorepo-template",
+  "version": "1.0.0",
+  "description": "MavsAI fullstack monorepo template with NestJS and React following company standards",
+  "main": ".prettierrc.js",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:all": "concurrently -n client,server -c blue,green \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "npm run dev --workspace=apps/client",
+    "dev:server": "npm run start:dev --workspace=apps/server",
+    "build:all": "npm run lint && npm run format:check && npm -ws run build",
+    "build:client": "npm run build --workspace=apps/client",
+    "build:server": "npm run build --workspace=apps/server",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "lint:all": "npm -ws run lint",
+    "format:write": "prettier --write .",
+    "format:check": "prettier --check .",
+    "format:all": "npm -ws run format:write",
+    "test:client": "npm run test --workspace=apps/client",
+    "test:server": "npm run test --workspace=apps/server",
+    "test:all": "npm -ws run test",
+    "type-check:all": "npm -ws run type-check",
+    "validate": "npm run lint && npm run format:check && npm run type-check:all && npm run test:all",
+    "precommit": "npm run lint:fix && npm run format:write && npm run type-check:all && npm run test:all",
+    "clean": "rimraf node_modules && npm -ws run clean",
+    "prepare": "husky"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@mavsai-ai/errors": "^0.0.2",
+    "@mavsai-ai/eslint-config": "^0.0.10",
+    "@mavsai-ai/http-errors": "^0.0.4",
+    "@mavsai-ai/logger-core": "^0.0.4",
+    "@mavsai-ai/logger-pino": "^0.0.4",
+    "@mavsai-ai/prettier-config": "^0.0.10",
+    "@mavsai-ai/tsconfig": "^0.0.10",
+    "precommit": "^1.2.2",
+    "rimraf": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "concurrently": "^9.2.1",
+    "husky": "^9.1.7",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.4"
+  }
+}

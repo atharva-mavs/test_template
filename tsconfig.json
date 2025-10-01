@@ -1,0 +1,8 @@
+{
+  "extends": "@mavsai-ai/tsconfig",
+  "compilerOptions": {
+    "composite": false
+  },
+  "include": ["apps/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
